@@ -206,9 +206,9 @@ throughout Vol. VII and Vol. VIII (and is never correct).
 
 ### Vol. VI - 1762 Becket
 
-- p.6, line 4       "know-lege" --> "know-ledge" (apparently a typo in Vol VI)
+- p.6, line 4       "know-lege" --> "know-ledge" (apparently a consitent typo in Vol VI)
+- p.7, line 7       "knowlege" --> "knowledge" 
 - p.15, line 8      opening paren in roman, but closing in italic type
-- p.19, line 15     "neither" --> "either" (sense is positive)
 - p.20, catch word  catch word not aligned to margin
 - p.38, line 5      "Derdermond" --> "Dendermond"
 - p.45, line 15     "wishfully" --> "wistfully", comp confused "sh" and "st" ligatures ?
